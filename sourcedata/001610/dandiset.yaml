@@ -1,0 +1,53 @@
+'@context': https://raw.githubusercontent.com/dandi/schema/master/releases/0.6.10/context.json
+access:
+- schemaKey: AccessRequirements
+  status: dandi:OpenAccess
+assetsSummary:
+  approach:
+  - name: electrophysiological approach
+    schemaKey: ApproachType
+  dataStandard:
+  - identifier: RRID:SCR_015242
+    name: Neurodata Without Borders (NWB)
+    schemaKey: StandardsType
+  measurementTechnique:
+  - name: spike sorting technique
+    schemaKey: MeasurementTechniqueType
+  - name: surgical technique
+    schemaKey: MeasurementTechniqueType
+  numberOfBytes: 8622874236
+  numberOfFiles: 276
+  numberOfSubjects: 48
+  schemaKey: AssetsSummary
+  species:
+  - identifier: http://purl.obolibrary.org/obo/NCBITaxon_10090
+    name: Mus musculus - House mouse
+    schemaKey: SpeciesType
+  variableMeasured:
+  - Units
+  - ElectrodeGroup
+citation: Inagaki, Hidehiko (2025) Integrator dynamics in cortico-basal ganglia loop
+  for flexible motor timing (Version draft) [Data set]. DANDI Archive. https://dandiarchive.org/dandiset/001610/draft
+contributor:
+- affiliation: []
+  email: hidehiko.inagaki@mpfi.org
+  includeInCitation: true
+  name: Inagaki, Hidehiko
+  roleName:
+  - dcite:ContactPerson
+  schemaKey: Person
+dateCreated: '2025-09-17T21:40:57.496203+00:00'
+description: "Data from \"Integrator dynamics in cortico-basal ganglia loop for flexible
+  motor timing\" Yang et al \nExample codes to plot data is at https://github.com/inagaki-lab/Yang_et_al_2024"
+id: DANDI:001610/draft
+identifier: DANDI:001610
+license:
+- spdx:CC-BY-4.0
+manifestLocation:
+- https://api.dandiarchive.org/api/dandisets/001610/versions/draft/assets/
+name: Integrator dynamics in cortico-basal ganglia loop for flexible motor timing
+repository: https://dandiarchive.org
+schemaKey: Dandiset
+schemaVersion: 0.6.10
+url: https://dandiarchive.org/dandiset/001610/draft
+version: draft
